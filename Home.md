@@ -1,4 +1,9 @@
-This package is helper library to implement **Mongodb Pagination** using **Golang** for official (https://github.com/mongodb/mongo-go-driver# mongodb/mongo-go-driver) package which supports  both normal queries and Aggregation pipelines with all information like Total records, Page, Per Page, Previous , Next, Total Page and query results.
+This package is helper library to implement **Mongodb Pagination** using **Golang** for official [mongodb/mongo-go-driver](https://github.com/mongodb/mongo-go-driver) package which supports  both normal queries and Aggregation pipelines with all information like Total records, Page, Per Page, Previous , Next, Total Page and query results.
+
+## Basic Examples
+
+Code is available in the [Example](https://github.com/gobeam/mongo-go-pagination/tree/master/example) folder.
+
 
 ## Install
 
